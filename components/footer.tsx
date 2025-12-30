@@ -98,8 +98,8 @@ export default function Footer() {
         <div className="text-center py-4 border-t border-white/10 text-white/60 text-xs">
           <p>
             Designed By -{" "}
-            <a href="https://www.ayukadevelopers.com" className="hover:text-white transition-colors">
-              AYUKA DEVELOPERS (www.ayukadevelopers.com | 9050404553)
+            <a href="" className="hover:text-white transition-colors">
+              ANISH ANAND (anish.anandroy@gmail.com | 7488403918)
             </a>
           </p>
         </div>
