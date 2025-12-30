@@ -40,27 +40,27 @@ export default function GalleryPage() {
     },
     {
       id: 5,
-      title: "Class Activity",
+      title: "Celebration Display",
       category: "Events",
-      image: "/event-art-activity.jpg",
+      image: "/display.jpg",
     },
     {
       id: 6,
-      title: "School Celebration",
+      title: "Cultural Event",
       category: "Events",
-      image: "/event-christmas.jpg",
+      image: "/display (1).jpg",
     },
     {
       id: 7,
-      title: "Campus Gathering",
+      title: "Worship Area",
       category: "Campus",
-      image: "/event-assembly.jpg",
+      image: "/display (2).jpg",
     },
     {
       id: 8,
-      title: "Student Activity",
+      title: "Teacher Activity",
       category: "Events",
-      image: "/event-mehendi.jpg",
+      image: "/display (3).jpg",
     },
   ]
 

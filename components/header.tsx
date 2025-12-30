@@ -33,7 +33,7 @@ export default function Header() {
 
   return (
     <header
-      className={`sticky top-0 z-50 w-full transition-all duration-300 ${
+      className={` top-0 z-50 w-full transition-all duration-300 ${
         isScrolled
           ? "bg-white/95 backdrop-blur-xl shadow-lg border-b border-border/40"
           : "bg-white/70 backdrop-blur-md border-b border-transparent"
