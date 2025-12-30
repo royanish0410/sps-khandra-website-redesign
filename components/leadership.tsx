@@ -123,11 +123,17 @@ export default function Leadership() {
                 <div className="space-y-4 text-foreground/70 leading-relaxed">
                   <p>
                     We Believe in the perfection that exits in each individual and that can be manifested through the
-                    right guidance on the part of the school.
+                    right guidance on the part of the school.There is a spark of genius in every student which needs a
+                    teacher to kindle it. We as facilitators try to imbibe in our students the value of courage, honesty,
+                    curiosity along with a spirit to work hard and be an achiever which will help make the world deem even
+                    better place to live in.
                   </p>
                   <p>
                     SANSKRITI PUBLIC SCHOOL aims at: Mastery in communication skills, clarity and independence in
-                    thoughts.
+                    thoughts,an appreciation of scientific economic, mental health and hygiene with ethical and cultural
+                    values. We specially seek co-operation of community and parents in this Humans of tomorrow project towards
+                    a better society. Constructive suggestions from our respected parents and well-wishers will elevate us on the
+                    ladder of success.
                   </p>
                   <p className="font-semibold text-primary">
                     Let us work together towards a better and happy world!!
